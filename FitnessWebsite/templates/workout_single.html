@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/static/css/style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+  <title>Single Muscle Workout</title>
+</head>
+<body>
+  <div class="container exercise-container">
+    <div class="page-header">
+      <div class="back-button">
+        <a href="/workout">
+          <i class="fas fa-arrow-left"></i>
+          Back to Workout Options
+        </a>
+      </div>
+      <h1><i class="fas fa-dumbbell"></i> Single Muscle Workout</h1>
+      <p>Choose your target muscle group</p>
+    </div>
+
+    <div class="muscle-categories">
+      <div class="categories-header">
+        <h2>Choose Your Target Muscle Group</h2>
+        <p>Select a muscle group to see specific exercises</p>
+      </div>
+      <div class="category-grid">
+        <button class="category-btn" onclick="window.location.href='/workout/single/chest'">
+          <div class="category-icon">
+            <i class="fas fa-heart"></i>
+          </div>
+          <h3>Chest</h3>
+          <p>Build a stronger chest</p>
+        </button>
+
+        <button class="category-btn" onclick="window.location.href='/workout/single/triceps'">
+          <div class="category-icon">
+            <i class="fas fa-dumbbell"></i>
+          </div>
+          <h3>Triceps</h3>
+          <p>Strengthen your arms</p>
+        </button>
+
+        <button class="category-btn" onclick="window.location.href='/workout/single/back'">
+          <div class="category-icon">
+            <i class="fas fa-user"></i>
+          </div>
+          <h3>Back</h3>
+          <p>Build a strong back</p>
+        </button>
+
+        <button class="category-btn" onclick="window.location.href='/workout/single/biceps'">
+          <div class="category-icon">
+            <i class="fas fa-hand-rock"></i>
+          </div>
+          <h3>Biceps</h3>
+          <p>Flex those muscles</p>
+        </button>
+
+        <button class="category-btn" onclick="window.location.href='/workout/single/shoulder'">
+          <div class="category-icon">
+            <i class="fas fa-weight-hanging"></i>
+          </div>
+          <h3>Shoulders</h3>
+          <p>Broad shoulders ahead</p>
+        </button>
+
+        <button class="category-btn" onclick="window.location.href='/workout/single/leg'">
+          <div class="category-icon">
+            <i class="fas fa-running"></i>
+          </div>
+          <h3>Legs</h3>
+          <p>Strong foundation</p>
+        </button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/static/css/style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+  <title>Workout Plan</title>
+</head>
+<body>
+  <div class="container exercise-container">
+    <div class="page-header">
+      <div class="back-button">
+        <a href="/dashboard">
+          <i class="fas fa-arrow-left"></i>
+          Back to Dashboard
+        </a>
+      </div>
+      <h1><i class="fas fa-dumbbell"></i> Workout Plan</h1>
+      <p>Choose your workout routine and start building strength</p>
+    </div>
+
+    <section class="suggested-plan">
+      <div class="suggested-plan-header">
+        <h2><i class="fas fa-lightbulb"></i> Suggested Plan</h2>
+        <p>A beginner-friendly 7-day split. Tap a day to jump to the matching single-muscle workout.</p>
+      </div>
+
+      <div class="plan-grid">
+        <a class="plan-day" href="/workout/single/chest" aria-label="Day 1: Chest workout">
+          <div class="plan-badge">Day 1</div>
+          <div class="plan-icon"><i class="fas fa-heart"></i></div>
+          <div class="plan-content">
+            <h3>Chest</h3>
+            <p>Push movements + form focus</p>
+          </div>
+          <div class="plan-arrow"><i class="fas fa-arrow-right"></i></div>
+        </a>
+
+        <a class="plan-day" href="/workout/single/back" aria-label="Day 2: Back workout">
+          <div class="plan-badge">Day 2</div>
+          <div class="plan-icon"><i class="fas fa-user"></i></div>
+          <div class="plan-content">
+            <h3>Back</h3>
+            <p>Pull movements + posture</p>
+          </div>
+          <div class="plan-arrow"><i class="fas fa-arrow-right"></i></div>
+        </a>
+
+        <a class="plan-day" href="/workout/single/leg" aria-label="Day 3: Legs workout">
+          <div class="plan-badge">Day 3</div>
+          <div class="plan-icon"><i class="fas fa-running"></i></div>
+          <div class="plan-content">
+            <h3>Legs</h3>
+            <p>Lower-body strength & balance</p>
+          </div>
+          <div class="plan-arrow"><i class="fas fa-arrow-right"></i></div>
+        </a>
+
+        <a class="plan-day" href="/workout/single/shoulder" aria-label="Day 4: Shoulders workout">
+          <div class="plan-badge">Day 4</div>
+          <div class="plan-icon"><i class="fas fa-weight-hanging"></i></div>
+          <div class="plan-content">
+            <h3>Shoulders</h3>
+            <p>Controlled reps + stability</p>
+          </div>
+          <div class="plan-arrow"><i class="fas fa-arrow-right"></i></div>
+        </a>
+
+        <a class="plan-day" href="/workout/single/biceps" aria-label="Day 5: Biceps workout">
+          <div class="plan-badge">Day 5</div>
+          <div class="plan-icon"><i class="fas fa-hand-rock"></i></div>
+          <div class="plan-content">
+            <h3>Biceps</h3>
+            <p>Tempo curls + full range</p>
+          </div>
+          <div class="plan-arrow"><i class="fas fa-arrow-right"></i></div>
+        </a>
+
+        <a class="plan-day" href="/workout/single/triceps" aria-label="Day 6: Triceps workout">
+          <div class="plan-badge">Day 6</div>
+          <div class="plan-icon"><i class="fas fa-dumbbell"></i></div>
+          <div class="plan-content">
+            <h3>Triceps</h3>
+            <p>Elbow-friendly extensions</p>
+          </div>
+          <div class="plan-arrow"><i class="fas fa-arrow-right"></i></div>
+        </a>
+
+        <div class="plan-day plan-day-rest" role="group" aria-label="Day 7: Rest day">
+          <div class="plan-badge">Day 7</div>
+          <div class="plan-icon"><i class="fas fa-bed"></i></div>
+          <div class="plan-content">
+            <h3>Rest</h3>
+            <p>Recover, stretch, and hydrate</p>
+          </div>
+          <div class="plan-arrow"><i class="fas fa-circle-check"></i></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="workout-cards">
+      <a href="/workout/single" class="workout-card-btn">
+        <div class="card-icon">
+          <i class="fas fa-fire"></i>
+        </div>
+        <div class="card-content">
+          <h3>Single Muscle</h3>
+          <p>Targeted muscle group training for maximum focus</p>
+        </div>
+        <div class="card-arrow">
+          <i class="fas fa-arrow-right"></i>
+        </div>
+      </a>
+
+      <button class="workout-card-btn coming-soon" disabled>
+        <div class="card-icon">
+          <i class="fas fa-dumbbell"></i>
+        </div>
+        <div class="card-content">
+          <h3>Push Pull Leg</h3>
+          <p>Full body workout split for balanced muscle development</p>
+          <div class="coming-soon-badge">Coming Soon</div>
+        </div>
+        <div class="card-arrow">
+          <i class="fas fa-clock"></i>
+        </div>
+      </button>
+
+      <button class="workout-card-btn coming-soon" disabled>
+        <div class="card-icon">
+          <i class="fas fa-weight-hanging"></i>
+        </div>
+        <div class="card-content">
+          <h3>Double Muscle</h3>
+          <p>Upper and lower body split for focused training</p>
+          <div class="coming-soon-badge">Coming Soon</div>
+        </div>
+        <div class="card-arrow">
+          <i class="fas fa-clock"></i>
+        </div>
+      </button>
+    </div>
+
+    <div id="muscleSection"></div>
+  </div>
+
+  <script src="/static/js/workout.js"></script>
+</body>
+</html>

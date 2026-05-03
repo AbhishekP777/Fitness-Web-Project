@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/static/css/style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+  <title> Dashboard </title>
+</head>
+
+<body>
+  <div class="container">
+    <div class="dashboard-header">
+      <div class="logout-button">
+        <a href="/">
+          <i class="fas fa-sign-out-alt"></i>
+          Logout
+        </a>
+      </div>
+      <div class="dashboard-title">
+        <h1>Welcome to Your Fitness Journey!</h1>
+        <p>Choose your plan and start your transformation</p>
+      </div>
+    </div>
+    
+    <div class="dashboard-cards">
+      <a href="/workout" class="dashboard-card workout-card">
+        <div class="card-icon">
+          <i class="fas fa-dumbbell"></i>
+        </div>
+        <div class="card-content">
+          <h3>Workout Plan</h3>
+          <p>Build strength and endurance with our comprehensive workout routines</p>
+        </div>
+        <div class="card-arrow">
+          <i class="fas fa-arrow-right"></i>
+        </div>
+      </a>
+      
+      <a href="/diet" class="dashboard-card diet-card">
+        <div class="card-icon">
+          <i class="fas fa-apple-alt"></i>
+        </div>
+        <div class="card-content">
+          <h3>Diet Plan</h3>
+          <p>Fuel your body with healthy nutrition and balanced meal plans</p>
+        </div>
+        <div class="card-arrow">
+          <i class="fas fa-arrow-right"></i>
+        </div>
+      </a>
+    </div>
+  </div>
+</body>
+</html>

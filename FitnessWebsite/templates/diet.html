@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/static/css/style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+  <title>Diet Plan</title>
+</head>
+<body>
+  <div class="container exercise-container">
+    <div class="page-header">
+      <div class="back-button">
+        <a href="/dashboard">
+          <i class="fas fa-arrow-left"></i>
+          Back to Dashboard
+        </a>
+      </div>
+      <h1><i class="fas fa-apple-alt"></i> Diet Plan</h1>
+      <p>Choose your nutrition plan and fuel your fitness journey</p>
+    </div>
+
+    <div class="diet-cards">
+      <button class="diet-card-btn" onclick="showDiet('gain')">
+        <div class="card-icon">
+          <i class="fas fa-arrow-up"></i>
+        </div>
+        <div class="card-content">
+          <h3>Weight Gain</h3>
+          <p>High-calorie nutrition plan for healthy muscle building</p>
+        </div>
+        <div class="card-arrow">
+          <i class="fas fa-arrow-right"></i>
+        </div>
+      </button>
+
+      <button class="diet-card-btn" onclick="showDiet('loss')">
+        <div class="card-icon">
+          <i class="fas fa-arrow-down"></i>
+        </div>
+        <div class="card-content">
+          <h3>Weight Loss</h3>
+          <p>Calorie-controlled meals for sustainable weight reduction</p>
+        </div>
+        <div class="card-arrow">
+          <i class="fas fa-arrow-right"></i>
+        </div>
+      </button>
+
+      <button class="diet-card-btn" onclick="showDiet('maintain')">
+        <div class="card-icon">
+          <i class="fas fa-balance-scale"></i>
+        </div>
+        <div class="card-content">
+          <h3>Weight Maintain</h3>
+          <p>Balanced nutrition plan to maintain your current weight</p>
+        </div>
+        <div class="card-arrow">
+          <i class="fas fa-arrow-right"></i>
+        </div>
+      </button>
+    </div>
+
+    <div id="dietSection"></div>
+  </div>
+
+  <script src="/static/js/diet.js"></script>
+</body>
+</html>

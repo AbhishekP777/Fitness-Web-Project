@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/static/css/style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+  <title>{{ muscle }} Exercises</title>
+</head>
+<body>
+  <div class="container exercise-container">
+    <div id="muscleSection">
+      <!-- Content will be loaded by JS -->
+    </div>
+  </div>
+
+  <script src="/static/js/workout.js"></script>
+  <script>
+    const selectedMuscle = "{{ muscle }}";
+    showExercises(selectedMuscle);
+  </script>
+</body>
+</html>
